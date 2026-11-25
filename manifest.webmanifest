@@ -1,0 +1,16 @@
+{
+  "name": "GateBase — GATE 2029 Mission Control",
+  "short_name": "GateBase",
+  "description": "Personal GATE CSE 2029 study OS: roadmap, syllabus tracker, PYQ vault, 500 Route, JNTUH command center and AI Coach.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F6F9",
+  "theme_color": "#4F46E5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

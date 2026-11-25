@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>GateBase · GATE 2029 Mission Control</title>
+<meta name="description" content="Personal GATE CSE 2029 study OS — roadmap, syllabus tracker, PYQ vault, 500 Route, JNTUH command center and an AI Coach that runs on your data.">
+<meta name="theme-color" content="#F5F6F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1017" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="GateBase">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234F46E5'/%3E%3Cpath d='M32 16 10 26l22 10 18-8.2V40h4V26L32 16z' fill='%23fff'/%3E%3Cpath d='M20 34.5V42c0 3.3 5.4 7 12 7s12-3.7 12-7v-7.5l-12 5.4-12-5.4z' fill='%23C7D2FE'/%3E%3C/svg%3E">
+<script>
+/* apply saved theme before first paint (no flash) */
+(function(){try{
+  var t=localStorage.getItem("gatebase-theme");
+  if(!t){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  if(t==="dark")document.documentElement.classList.add("dark");
+}catch(e){}})();
+</script>
+<link rel="stylesheet" href="style.css?v=26">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 64 64" width="22" height="22"><path d="M32 16 10 26l22 10 18-8.2V40h4V26L32 16z" fill="currentColor"/><path d="M20 34.5V42c0 3.3 5.4 7 12 7s12-3.7 12-7v-7.5l-12 5.4-12-5.4z" fill="currentColor" opacity=".45"/></svg>
+      </div>
+      <div>
+        <div class="brand-name">GateBase</div>
+        <div class="brand-sub">GATE 2029 · 2030</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-meta">
+        <button class="meta-btn" onclick="GH.theme.toggle()" aria-label="Toggle dark mode"><span class="meta-ic" id="themeIcon"></span></button>
+        <button class="meta-btn" onclick="GH.openSettings()">Settings</button>
+        <span class="ver">v2.6</span>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop" onclick="GH.toggleSidebar(false)"></div>
+
+  <main class="main">
+    <div class="topbar">
+      <button class="btn-icon" onclick="GH.toggleSidebar()" aria-label="Menu"><span id="menuIcon"></span></button>
+      <div class="topbar-title" id="topbarTitle">Dashboard</div>
+      <div class="net-pill" id="netPill"></div>
+      <button class="btn-icon" onclick="GH.theme.toggle()" aria-label="Toggle dark mode"><span id="themeIcon2"></span></button>
+    </div>
+    <div class="content" id="view"></div>
+  </main>
+</div>
+
+<button class="fab" id="fab" onclick="GH.chat.go()" aria-label="AI Coach"><span id="fabIcon"></span></button>
+
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="GH.closeDrawer()"></div>
+<aside class="drawer" id="drawer"></aside>
+
+<div class="quiz-wrap" id="quizWrap"><div class="quiz-card" id="quizCard"></div></div>
+
+<div class="modal-wrap" id="modalWrap" onclick="if(event.target===this)GH.closeModal()"><div class="modal" id="modal"></div></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data-core.js?v=26"></script>
+<script src="js/data-analysis.js?v=26"></script>
+<script src="js/data-plan.js?v=26"></script>
+<script src="js/data-opps.js?v=26"></script>
+<script src="js/data-route500.js?v=26"></script>
+<script src="js/data-jntuh.js?v=26"></script>
+<script src="js/data-questions.js?v=26"></script>
+<script src="js/data-questions2.js?v=26"></script>
+<script src="js/app.js?v=26"></script>
+<script src="js/views-roadmap.js?v=26"></script>
+<script src="js/views-route500.js?v=26"></script>
+<script src="js/views-jntuh.js?v=26"></script>
+<script src="js/views-study.js?v=26"></script>
+<script src="js/views-pyq.js?v=26"></script>
+<script src="js/views-tracks.js?v=26"></script>
+<script src="js/views-resources.js?v=26"></script>
+<script src="js/views-progress.js?v=26"></script>
+<script src="js/quiz.js?v=26"></script>
+<script src="js/llm.js?v=26"></script>
+<script src="js/ai.js?v=26"></script>
+<script src="js/views-ai.js?v=26"></script>
+<script>GH.init();</script>
+</body>
+</html>
