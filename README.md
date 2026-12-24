@@ -1,5 +1,9 @@
 # GateBase — GATE 2029 Mission Control
 
+[![Live on Vercel](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel&logoColor=white)](https://gatebase-sand.vercel.app)
+
+**Live Site:** https://gatebase-sand.vercel.app
+
 A 100% static study OS for one student's GATE CSE 2029 campaign: dashboard, 16-step roadmap, syllabus tracker, PYQ vault (2016–2026 papers + baked answer keys), the 500 Route strategy module, JNTUH R25 semester command center, parallel-tracks (DevSecOps / scholarships) radar, resources, progress analytics — and an **AI Coach** that answers grounded in your real in-app data.
 
 No build step. No database. No tracking. All progress lives in `localStorage` in your browser (export/import from Settings).
